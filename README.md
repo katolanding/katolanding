@@ -10,7 +10,7 @@
 
 ## `$ whoami`
 
-Soy **Karla Dedios**, estudiante de **Ingeniería en Computación e Informática** en la **Universidad Andrés Bello**, Chile. Busco mi primera práctica profesional en TI, con interés en **ciberseguridad**, **desarrollo de software** y **redes**.
+Computer Engineering Student | Cybersecurity, Networking & Cloud Computing | Continuous Learner
 
 ## `$ cat stack.txt`
 
