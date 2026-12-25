@@ -1,77 +1,165 @@
+<a id="top"></a>
+
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./light.svg" />
-  <img src="./dark.svg" width="100%" alt="Karla Dedios: retrato ASCII con barra de anonimato y presentación de informática" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img src="./assets/header-dark.svg" width="100%" alt="Karla Dedios, Computer Engineering and Informatics student at Universidad Andrés Bello, Chile. Cybersecurity intern preparing for CompTIA Security+. Interests: security, software development, networks and systems." />
 </picture>
+
+<br />
+
+<b>English</b> · <a href="https://github.com/godcrafted/godcrafted/blob/main/README.es.md">Español</a>
+
+<a href="#about"><code>whoami</code></a> &nbsp;
+<a href="#now"><code>now</code></a> &nbsp;
+<a href="#security"><code>security</code></a> &nbsp;
+<a href="#projects"><code>projects</code></a> &nbsp;
+<a href="#skills"><code>skills</code></a> &nbsp;
+<a href="#contact"><code>contact</code></a>
 
 </div>
 
+<a id="about"></a>
+
 ## `$ whoami`
 
-Computer Engineering Student | Cybersecurity, Networking & Cloud Computing | Continuous Learner
+I'm Karla, a Computer Engineering & Informatics student at Universidad Andrés Bello (Chile), currently completing my professional internship in a cybersecurity unit.
 
-## `$ cat stack.txt`
+I like understanding how systems work and how to protect them, and I practice by building small, tested tools. I haven't picked a single specialization yet, so I keep learning across security, networks, software development and cloud.
 
-- **Lenguajes:** Java, JavaScript, HTML y CSS; Python (en aprendizaje mediante proyectos).
-- **Desarrollo:** React, Node.js y Java Swing.
-- **Bases de datos:** MySQL, MongoDB.
-- **Sistemas y redes:** Linux, Windows, conceptos de redes TCP/IP.
-- **Herramientas:** Git, GitHub, Bash, Apache NetBeans.
-- **Seguridad:** laboratorios de TryHackMe y DVWA; en preparación para ISC2 Certified in Cybersecurity (CC) (*aún no obtenida*).
+I'm interested in international and remote opportunities.
+
+**Languages:** Spanish (native) · Korean (fluent) · English (advanced)
+
+<a id="now"></a>
+
+## `$ cat now.log`
+
+- **Cybersecurity internship:** supporting security monitoring and analysis, vulnerability management, security-event review and documentation.
+- **Preparing for** CompTIA Security+.
+- **Building** PetConnect, a mobile app for pets, currently in closed beta.
+- **Practicing** with hands-on labs and intentionally vulnerable apps such as DVWA.
+
+<a id="security"></a>
+
+## `$ security --in-practice`
+
+| Area | Where it shows up |
+| --- | --- |
+| **Monitoring & detection** | Support for security monitoring and event review during my internship · Security Log Analyzer flags IPs with repeated failed SSH logins |
+| **Vulnerability management** | Support for vulnerability management during my internship · web vulnerability practice in DVWA |
+| **Availability** | Network Service Monitor checks that configured services respond and tracks response times |
+| **Secure habits** | Fictional data in every test and sample · tools scoped to explicitly configured targets · automated tests before deploying |
+| **Documentation** | Security documentation during my internship · clear READMEs for every project |
+
+<a id="projects"></a>
 
 ## `$ ls projects/ --featured`
 
-<a href="https://github.com/katolanding/focuslab-student-dashboard"><img src="./assets/focuslab-title.svg" alt="FocusLab — Student Dashboard · React / Vite" width="100%" /></a>
+<a href="https://github.com/godcrafted/focuslab-student-dashboard">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/focuslab-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects/focuslab-light.svg" />
+    <img src="./assets/projects/focuslab-dark.svg" width="100%" alt="Project 01: FocusLab, Student Dashboard (React, Vite). CI/CD" />
+  </picture>
+</a>
 
-Aplicación de productividad académica con gestión de tareas, calendario, temporizador Pomodoro, estadísticas y modo claro/oscuro.
+An academic productivity app with task management, a monthly calendar, a Pomodoro timer, statistics and light/dark mode. Tests run and the site deploys to GitHub Pages through GitHub Actions.
 
-<a href="https://katolanding.github.io/focuslab-student-dashboard/"><img src="./assets/demo-button.svg" alt="Ver aplicación en vivo" height="32" /></a> &nbsp; <a href="https://github.com/katolanding/focuslab-student-dashboard"><img src="./assets/source-button.svg" alt="Código fuente" height="32" /></a>
+> **Security angle:** every change passes automated tests in CI before it reaches the public site.
 
-<a href="https://github.com/katolanding/security-log-analyzer"><img src="./assets/security-title.svg" alt="Security Log Analyzer · Python / Blue Team" width="100%" /></a>
+<a href="https://godcrafted.github.io/focuslab-student-dashboard/"><img src="./assets/buttons/demo.svg" height="34" alt="Live demo" /></a>&nbsp;
+<a href="https://github.com/godcrafted/focuslab-student-dashboard"><img src="./assets/buttons/code.svg" height="34" alt="View code" /></a>
 
-Analiza registros de autenticación SSH, cuenta accesos fallidos y exitosos, agrupa eventos por IP y genera informes JSON. Incluye pruebas unitarias y registros ficticios.
+<a href="https://github.com/godcrafted/security-log-analyzer">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/security-log-analyzer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects/security-log-analyzer-light.svg" />
+    <img src="./assets/projects/security-log-analyzer-dark.svg" width="100%" alt="Project 02: Security Log Analyzer (Python). Detection" />
+  </picture>
+</a>
 
-<a href="https://github.com/katolanding/security-log-analyzer"><img src="./assets/source-button.svg" alt="Ver código fuente" height="32" /></a> &nbsp; <a href="https://github.com/katolanding/security-log-analyzer/tree/main/tests"><img src="./assets/tests-button.svg" alt="Ver pruebas" height="32" /></a>
+A local tool that parses SSH (`sshd`) authentication logs: it counts failed and successful logins, groups failures by IP and target user, flags IPs that reach a configurable threshold and exports JSON reports. No external dependencies; tested with fictional sample logs.
 
-<a href="https://github.com/katolanding/network-service-monitor"><img src="./assets/network-title.svg" alt="Network Service Monitor · Python / Redes" width="100%" /></a>
+> **Security angle:** detects possible brute-force patterns, and the logs are processed locally without leaving the machine.
 
-Comprobación de disponibilidad de servicios TCP indicados explícitamente, tiempos de respuesta e informes JSON. Incluye pruebas con conexiones simuladas, sin tráfico real en los tests.
+<a href="https://github.com/godcrafted/security-log-analyzer"><img src="./assets/buttons/code.svg" height="34" alt="View code" /></a>&nbsp;
+<a href="https://github.com/godcrafted/security-log-analyzer/tree/main/tests"><img src="./assets/buttons/tests.svg" height="34" alt="Tests" /></a>
 
-<a href="https://github.com/katolanding/network-service-monitor"><img src="./assets/source-button.svg" alt="Ver código fuente" height="32" /></a> &nbsp; <a href="https://github.com/katolanding/network-service-monitor/tree/main/tests"><img src="./assets/tests-button.svg" alt="Ver pruebas" height="32" /></a>
+<a href="https://github.com/godcrafted/network-service-monitor">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/network-service-monitor-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects/network-service-monitor-light.svg" />
+    <img src="./assets/projects/network-service-monitor-dark.svg" width="100%" alt="Project 03: Network Service Monitor (Python). Availability" />
+  </picture>
+</a>
 
-<img src="./assets/petconnect-title.svg" alt="PetConnect · Aplicación móvil en desarrollo" width="100%" />
+Checks whether explicitly configured TCP services accept connections, measures response times and saves JSON reports. By design it doesn't discover hosts or scan ports, and its tests use simulated connections.
 
-App comunitaria de mascotas con mapa social y funciones de paseos y alertas en fase beta. **Repositorio privado**; funcionalidades para usuarios reales todavía en desarrollo.
+> **Security angle:** availability is one of the three pillars of security (confidentiality, integrity, availability), and the tool only touches targets that were explicitly authorized.
 
-### Otros proyectos académicos
+<a href="https://github.com/godcrafted/network-service-monitor"><img src="./assets/buttons/code.svg" height="34" alt="View code" /></a>&nbsp;
+<a href="https://github.com/godcrafted/network-service-monitor/tree/main/tests"><img src="./assets/buttons/tests.svg" height="34" alt="Tests" /></a>
 
-| Proyecto | Tecnologías / contribución |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/petconnect-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects/petconnect-light.svg" />
+  <img src="./assets/projects/petconnect-dark.svg" width="100%" alt="Project 04: PetConnect (React, TypeScript). Mobile, beta" />
+</picture>
+
+A mobile app for pet wellbeing, community and services, with a social map, walks and alerts. Built with React, TypeScript, Vite, Tailwind CSS, Capacitor and Supabase.
+
+<img src="./assets/buttons/private.svg" height="34" alt="Private repository, closed beta" />
+
+### Team projects
+
+| Project | Stack | My contribution |
+| --- | --- | --- |
+| [Gym Routine Manager](https://github.com/godcrafted/gestion-rutinas-gimnasio) | Java Swing · MySQL | Backend logic, Observer pattern, MySQL access and the routine-generation window |
+| Sabores Urbanos | React · Node.js · MongoDB | Customers and tables modules of a restaurant-management system |
+
+<a id="skills"></a>
+
+## `$ cat skills.txt`
+
+| Area | Tools |
 | --- | --- |
-| **Sabores Urbanos** | React, Node.js, MongoDB; módulos de clientes y mesas en un sistema de restaurante grupal. |
-| **Gestión de gimnasio** | Aplicación de escritorio con Java Swing y base de datos MySQL. |
+| **Languages** | Java · JavaScript · HTML · CSS · Python |
+| **Development** | React · Node.js · Java Swing |
+| **Databases** | MySQL · MongoDB |
+| **Systems & networks** | Linux · Windows · TCP/IP fundamentals |
+| **Tools** | Git · GitHub · GitHub Actions · Bash · Apache NetBeans |
+| **Security** | Log analysis · security monitoring and event review · vulnerability management fundamentals · web vulnerability practice (DVWA) |
 
 ## `$ git stats --profile`
 
 <div align="center">
 
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=katolanding&amp;show_icons=true&amp;theme=dark&amp;bg_color=07140E&amp;border_color=20A462&amp;title_color=00DE80&amp;icon_color=00DE80&amp;text_color=C5EAD6" alt="Estadísticas de GitHub" />
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=katolanding&amp;layout=compact&amp;theme=dark&amp;bg_color=07140E&amp;border_color=20A462&amp;title_color=00DE80&amp;text_color=C5EAD6" alt="Lenguajes más utilizados en repositorios públicos" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=godcrafted&show_icons=true&hide_border=false&bg_color=0E1A21&border_color=1E3440&title_color=56D4E4&icon_color=56D4E4&text_color=BFD3D8&border_radius=8" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=godcrafted&show_icons=true&hide_border=false&bg_color=FFFFFF&border_color=CFE0E4&title_color=0A7584&icon_color=0A7584&text_color=33454A&border_radius=8" />
+  <img height="160" src="https://github-stats-extended.vercel.app/api?username=godcrafted&show_icons=true&hide_border=false&bg_color=0E1A21&border_color=1E3440&title_color=56D4E4&icon_color=56D4E4&text_color=BFD3D8&border_radius=8" alt="GitHub stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=godcrafted&layout=compact&bg_color=0E1A21&border_color=1E3440&title_color=56D4E4&text_color=BFD3D8&border_radius=8" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=godcrafted&layout=compact&bg_color=FFFFFF&border_color=CFE0E4&title_color=0A7584&text_color=33454A&border_radius=8" />
+  <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=godcrafted&layout=compact&bg_color=0E1A21&border_color=1E3440&title_color=56D4E4&text_color=BFD3D8&border_radius=8" alt="Most used languages in public repositories" />
+</picture>
 
 </div>
 
-<sub>Las tarjetas dependen de un servicio externo y pueden no cargarse temporalmente. Los lenguajes reflejan el código disponible en los repositorios, no el nivel de dominio.</sub>
+<sub>Cards generated by an external service. Languages reflect code in public repositories, not skill level.</sub>
 
-## `$ locale --languages`
-
-Español (nativo) · Coreano (fluido) · Inglés (avanzado)
+<a id="contact"></a>
 
 ## `$ contact`
 
 <p align="center">
-  <a href="https://github.com/katolanding"><img src="./icons/github.svg" alt="GitHub" width="36" height="36" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="mailto:karla.ssdd3@gmail.com"><img src="./icons/mail.svg" alt="Correo electrónico" width="36" height="36" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/karla-dedios-adrianzen-4596352ab"><img src="./icons/linkedin.svg" alt="LinkedIn" width="36" height="36" /></a>
+  <a href="https://www.linkedin.com/in/karla-dedios-adrianzen-4596352ab"><img src="./assets/icons/linkedin.svg" width="44" height="44" alt="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="mailto:kdediosadrianzen@gmail.com"><img src="./assets/icons/mail.svg" width="44" height="44" alt="Email" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/godcrafted"><img src="./assets/icons/github.svg" width="44" height="44" alt="GitHub" /></a>
 </p>
 
+<p align="center"><sub><a href="#top">↑ back to top</a></sub></p>
