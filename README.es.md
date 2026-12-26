@@ -157,7 +157,7 @@ App móvil de bienestar, comunidad y servicios para mascotas, con mapa social, p
 ## `$ contact`
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/karla-dedios-adrianzen-4596352ab"><img src="./assets/icons/linkedin.svg" width="44" height="44" alt="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/karla-dedios-4596352ab"><img src="./assets/icons/linkedin.svg" width="44" height="44" alt="LinkedIn" /></a>&nbsp;&nbsp;
   <a href="mailto:kdediosadrianzen@gmail.com"><img src="./assets/icons/mail.svg" width="44" height="44" alt="Correo" /></a>&nbsp;&nbsp;
   <a href="https://github.com/godcrafted"><img src="./assets/icons/github.svg" width="44" height="44" alt="GitHub" /></a>
 </p>
